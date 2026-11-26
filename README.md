@@ -13,9 +13,7 @@
 - Telegram: [@uneedaslap](https://t.me/uneedaslap)
 - CodeWars: [bohemianjerk](https://www.codewars.com/users/bohemianjerk)
 
-## 🎨 Хобби
-- Лепка из глины  
-- Гитара  
+## 🎨 Хобби 
 - Шахматы
 
 <details>
