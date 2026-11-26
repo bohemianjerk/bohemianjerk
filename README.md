@@ -36,9 +36,7 @@
   - Telegram: [@uneedaslap](https://t.me/uneedaslap)
   - CodeWars: [bohemianjerk](https://www.codewars.com/users/bohemianjerk)
 
-## 🎨 Hobbies
-  - Clay sculpting  
-  - Guitar  
+## 🎨 Hobbies 
   - Chess
 
 </details>
